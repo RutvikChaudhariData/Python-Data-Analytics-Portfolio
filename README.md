@@ -66,3 +66,28 @@
 - **Objective:** Parse hierarchical JSON payloads, flatten nested fields (`pd.json_normalize`), and aggregate revenue metrics by customer tier.
 - **Tools:** Python (JSON, Pandas)
 - **Status:** Complete
+
+## Project 14: RFM Customer Segmentation
+- **Objective:** Bin customer monetary spend (`pd.cut`), assign vectorized behavioral segments (`np.where`), and aggregate cohort revenue.
+- **Tools:** Python (Pandas, NumPy)
+- **Status:** Complete
+
+## Project 15: Monte Carlo Revenue Simulation
+- **Objective:** Run 10,000 stochastic trials sampling from Normal and Uniform distributions to quantify expected revenue and 5th-percentile downside risk.
+- **Tools:** Python (NumPy)
+- **Status:** Complete
+
+## Project 16: SQL Common Table Expressions (CTEs)
+- **Objective:** Build a modular multi-step SQL pipeline using `WITH ... AS` to isolate high-value repeat customers and calculate average order value.
+- **Tools:** Python (SQLite3, Pandas)
+- **Status:** Complete
+
+## Project 17: Correlation Matrix & Driver Analysis
+- **Objective:** Compute a multi-variable Pearson correlation matrix to rank primary revenue drivers and filter out statistical noise.
+- **Tools:** Python (Pandas)
+- **Status:** Complete
+
+## Project 18: Pareto 80/20 Revenue Analysis
+- **Objective:** Calculate cumulative revenue share (`cumsum`) to isolate the vital few products generating 80% of total revenue.
+- **Tools:** Python (Pandas)
+- **Status:** Complete
